@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetCare - Tienda de Mascotas</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo">
+                    <div class="logo-icon">🐾</div>
+                    <div class="logo-text">
+                        <h1>PetCare</h1>
+                        <p>Amor por tus mascotas</p>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <nav class="nav" id="nav">
+                    <a href="#productos">Productos</a>
+                    <a href="#adopcion">Adopción</a>
+                    <a href="#contacto">Contacto</a>
+                    <button class="cart-btn" id="cartBtn">
+                        🛒
+                        <span class="cart-count" id="cartCount">0</span>
+                    </button>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>Todo para el bienestar de tu mascota</h2>
+            <p>Los mejores productos y servicios con amor</p>
+            <button class="btn-primary">Ver Productos</button>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="productos" class="products-section">
+        <div class="container">
+            <h2 class="section-title">Nuestros Productos</h2>
+
+            <!-- Alimentos -->
+            <div class="category">
+                <h3 class="category-title">
+                    <span class="category-icon">🍖</span> Alimentos
+                </h3>
+                <div class="products-grid">
+                    <div class="product-card" data-category="alimentos">
+                        <div class="product-image orange-gradient">🦴</div>
+                        <div class="product-info">
+                            <h4>Alimento Premium Perros</h4>
+                            <p class="price">$45,000</p>
+                            <button class="btn-add-cart" data-name="Alimento Premium Perros" data-price="45000">
+                                Agregar al Carrito
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="alimentos">
+                        <div class="product-image orange-gradient">🐟</div>
+                        <div class="product-info">
+                            <h4>Alimento Premium Gatos</h4>
+                            <p class="price">$38,000</p>
+                            <button class="btn-add-cart" data-name="Alimento Premium Gatos" data-price="38000">
+                                Agregar al Carrito
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="alimentos">
+                        <div class="product-image orange-gradient">🥩</div>
+                        <div class="product-info">
+                            <h4>Snacks Naturales</h4>
+                            <p class="price">$15,000</p>
+                            <button class="btn-add-cart" data-name="Snacks Naturales" data-price="15000">
+                                Agregar al Carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Juguetes -->
+            <div class="category">
+                <h3 class="category-title">
+                    <span class="category-icon">🎾</span> Juguetes
+                </h3>
+                <div class="products-grid">
+                    <div class="product-card" data-category="juguetes">
+                        <div class="product-image pink-gradient">🎾</div>
+                        <div class="product-info">
+                            <h4>Pelota Interactiva</h4>
+                            <p class="price">$25,000</p>
+                            <button class="btn-add-cart" data-name="Pelota Interactiva" data-price="25000">
+                                Agregar al Carrito
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="juguetes">
+                        <div class="product-image pink-gradient">🐭</div>
+                        <div class="product-info">
+                            <h4>Ratón de Juguete</h4>
+                            <p class="price">$12,000</p>
+                            <button class="btn-add-cart" data-name="Ratón de Juguete" data-price="12000">
+                                Agregar al Carrito
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="juguetes">
+                        <div class="product-image pink-gradient">🪢</div>
+                        <div class="product-info">
+                            <h4>Cuerda para Masticar</h4>
+                            <p class="price">$18,000</p>
+                            <button class="btn-add-cart" data-name="Cuerda para Masticar" data-price="18000">
+                                Agregar al Carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Accesorios -->
+            <div class="category">
+                <h3 class="category-title">
+                    <span class="category-icon">🎀</span> Accesorios
+                </h3>
+                <div class="products-grid">
+                    <div class="product-card" data-category="accesorios">
+                        <div class="product-image blue-gradient">⭕</div>
+                        <div class="product-info">
+                            <h4>Collar Ajustable</h4>
+                            <p class="price">$22,000</p>
+                            <button class="btn-add-cart" data-name="Collar Ajustable" data-price="22000">
+                                Agregar al Carrito
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="accesorios">
+                        <div class="product-image blue-gradient">🛏️</div>
+                        <div class="product-info">
+                            <h4>Cama Suave Premium</h4>
+                            <p class="price">$65,000</p>
+                            <button class="btn-add-cart" data-name="Cama Suave Premium" data-price="65000">
+                                Agregar al Carrito
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="accesorios">
+                        <div class="product-image blue-gradient">🧳</div>
+                        <div class="product-info">
+                            <h4>Transportadora</h4>
+                            <p class="price">$85,000</p>
+                            <button class="btn-add-cart" data-name="Transportadora" data-price="85000">
+                                Agregar al Carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Adoption Section -->
+    <section id="adopcion" class="adoption-section">
+        <div class="container">
+            <h2 class="section-title">Adopta un Amigo</h2>
+            <p class="section-subtitle">Dale un hogar lleno de amor a estos angelitos</p>
+
+            <div class="adoption-grid">
+                <div class="adoption-card purple-bg">
+                    <div class="pet-image">🐱</div>
+                    <div class="pet-info">
+                        <h3>Luna</h3>
+                        <p class="pet-type">Gata</p>
+                        <p class="pet-age">2 años</p>
+                        <button class="btn-adopt">
+                            ❤️ Quiero Adoptarla
+                        </button>
+                    </div>
+                </div>
+
+                <div class="adoption-card blue-bg">
+                    <div class="pet-image">🐕</div>
+                    <div class="pet-info">
+                        <h3>Max</h3>
+                        <p class="pet-type">Perro</p>
+                        <p class="pet-age">3 años</p>
+                        <button class="btn-adopt">
+                            ❤️ Quiero Adoptarlo
+                        </button>
+                    </div>
+                </div>
+
+                <div class="adoption-card pink-bg">
+                    <div class="pet-image">🐰</div>
+                    <div class="pet-info">
+                        <h3>Coco</h3>
+                        <p class="pet-type">Conejo</p>
+                        <p class="pet-age">1 año</p>
+                        <button class="btn-adopt">
+                            ❤️ Quiero Adoptarlo
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-icon">🐾</div>
+            <h3>PetCare</h3>
+            <p>El amor por tus mascotas es nuestra pasión</p>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">WhatsApp</a>
+            </div>
+            <p class="copyright">© 2024 PetCare - Diseñado por Alejandra</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
