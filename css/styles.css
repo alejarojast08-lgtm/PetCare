@@ -7,7 +7,7 @@
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: linear-gradient(135deg, #fce4ec 0%, #f3e5f5 50%, #e3f2fd 100%);
+    background: linear-gradient(135deg, #fce4ec 0%, #f3e5f5 50%, #e1f5fe 100%);
     min-height: 100vh;
 }
 
@@ -17,10 +17,10 @@ body {
     padding: 0 20px;
 }
 
-/* Header */
+/* Header - BLANCO */
 .header {
     background: white;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 20px rgba(233, 30, 99, 0.1);
     position: sticky;
     top: 0;
     z-index: 1000;
@@ -41,11 +41,28 @@ body {
 
 .logo-icon {
     font-size: 3rem;
+    animation: pawMoveLogo 3s ease-in-out infinite;
+    display: inline-block;
+}
+
+@keyframes pawMoveLogo {
+    0%, 100% {
+        transform: translateX(0) rotate(0deg);
+    }
+    25% {
+        transform: translateX(-10px) rotate(-8deg);
+    }
+    50% {
+        transform: translateX(0) rotate(0deg);
+    }
+    75% {
+        transform: translateX(10px) rotate(8deg);
+    }
 }
 
 .logo-text h1 {
     font-size: 2rem;
-    background: linear-gradient(135deg, #9c27b0, #e91e63);
+    background: linear-gradient(135deg, #ce93d8, #f48fb1);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -53,7 +70,7 @@ body {
 
 .logo-text p {
     font-size: 0.9rem;
-    color: #666;
+    color: #ba68c8;
 }
 
 /* Navigation */
@@ -65,18 +82,21 @@ body {
 
 .nav a {
     text-decoration: none;
-    color: #333;
+    color: #7b1fa2;
     font-weight: 600;
     transition: color 0.3s;
+    padding: 8px 16px;
+    border-radius: 20px;
 }
 
 .nav a:hover {
-    color: #9c27b0;
+    color: #ec407a;
+    background-color: #fce4ec;
 }
 
 .cart-btn {
     position: relative;
-    background: #f3e5f5;
+    background: linear-gradient(135deg, #f8bbd0, #f48fb1);
     border: none;
     padding: 12px 18px;
     border-radius: 50px;
@@ -86,7 +106,7 @@ body {
 }
 
 .cart-btn:hover {
-    background: #e1bee7;
+    background: linear-gradient(135deg, #f48fb1, #ec407a);
     transform: scale(1.05);
 }
 
@@ -94,7 +114,7 @@ body {
     position: absolute;
     top: -5px;
     right: -5px;
-    background: #e91e63;
+    background: linear-gradient(135deg, #ff6090, #ff8fab);
     color: white;
     width: 25px;
     height: 25px;
@@ -104,6 +124,7 @@ body {
     justify-content: center;
     font-size: 0.8rem;
     font-weight: bold;
+    box-shadow: 0 2px 8px rgba(255, 96, 144, 0.3);
 }
 
 /* Mobile Menu Toggle */
@@ -119,7 +140,7 @@ body {
 .menu-toggle span {
     width: 30px;
     height: 3px;
-    background: #333;
+    background: linear-gradient(135deg, #ce93d8, #f48fb1);
     border-radius: 3px;
     transition: 0.3s;
 }
@@ -128,22 +149,25 @@ body {
 .hero {
     text-align: center;
     padding: 80px 20px;
+    background: linear-gradient(135deg, rgba(252, 228, 236, 0.5), rgba(243, 229, 245, 0.5));
+    border-radius: 30px;
+    margin: 20px;
 }
 
 .hero h2 {
     font-size: 3rem;
-    color: #333;
+    color: #f48fb1;
     margin-bottom: 20px;
 }
 
 .hero p {
     font-size: 1.5rem;
-    color: #666;
+    color: #ab47bc;
     margin-bottom: 30px;
 }
 
 .btn-primary {
-    background: linear-gradient(135deg, #9c27b0, #e91e63);
+    background: linear-gradient(135deg, #ce93d8, #f48fb1);
     color: white;
     border: none;
     padding: 18px 40px;
@@ -152,11 +176,13 @@ body {
     font-weight: bold;
     cursor: pointer;
     transition: all 0.3s;
+    box-shadow: 0 4px 15px rgba(206, 147, 216, 0.4);
 }
 
 .btn-primary:hover {
     transform: translateY(-3px);
-    box-shadow: 0 10px 30px rgba(156, 39, 176, 0.4);
+    box-shadow: 0 10px 30px rgba(206, 147, 216, 0.5);
+    background: linear-gradient(135deg, #ba68c8, #ec407a);
 }
 
 /* Products Section */
@@ -167,7 +193,10 @@ body {
 .section-title {
     text-align: center;
     font-size: 2.5rem;
-    color: #333;
+    background: linear-gradient(135deg, #ba68c8, #f48fb1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
     margin-bottom: 50px;
 }
 
@@ -177,7 +206,7 @@ body {
 
 .category-title {
     font-size: 2rem;
-    color: #9c27b0;
+    color: #ba68c8;
     margin-bottom: 30px;
     display: flex;
     align-items: center;
@@ -195,36 +224,59 @@ body {
 }
 
 .product-card {
-    background: white;
+    background: linear-gradient(135deg, #fff9fc, #ffffff);
     border-radius: 20px;
     overflow: hidden;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 8px 25px rgba(206, 147, 216, 0.2);
     transition: all 0.3s;
+    border: 2px solid #fce4ec;
 }
 
 .product-card:hover {
     transform: translateY(-10px);
-    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 15px 40px rgba(206, 147, 216, 0.3);
+    border-color: #f8bbd0;
 }
 
-.product-image {
-    height: 200px;
+/* NUEVO: Contenedor de imágenes de productos */
+.product-image-container {
+    height: 250px;
+    width: 100%;
     display: flex;
     align-items: center;
     justify-content: center;
+    overflow: hidden;
+    padding: 20px;
+}
+
+/* NUEVO: Estilos para las imágenes reales */
+.product-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+/* NUEVO: Efecto hover en las imágenes */
+.product-card:hover .product-img {
+    transform: scale(1.1);
+}
+
+/* Para productos sin imagen (emojis) */
+.emoji-icon {
     font-size: 6rem;
 }
 
 .orange-gradient {
-    background: linear-gradient(135deg, #ffecb3, #ffe082);
+    background: linear-gradient(135deg, #fff9e6, #ffe9b3);
 }
 
 .pink-gradient {
-    background: linear-gradient(135deg, #f8bbd0, #f48fb1);
+    background: linear-gradient(135deg, #fce4ec, #f8bbd0);
 }
 
 .blue-gradient {
-    background: linear-gradient(135deg, #b3e5fc, #81d4fa);
+    background: linear-gradient(135deg, #e1f5fe, #b3e5fc);
 }
 
 .product-info {
@@ -233,45 +285,54 @@ body {
 
 .product-info h4 {
     font-size: 1.3rem;
-    color: #333;
+    color: #7b1fa2;
     margin-bottom: 10px;
 }
 
 .price {
     font-size: 1.8rem;
     font-weight: bold;
-    color: #9c27b0;
+    background: linear-gradient(135deg, #ba68c8, #f48fb1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
     margin-bottom: 20px;
 }
 
+/* Botón Agregar al Carrito - TONOS PASTELES */
 .btn-add-cart {
     width: 100%;
-    background: #9c27b0;
+    background: linear-gradient(135deg, #ffc9e3, #d4b5f7, #b8e3ff);
     color: white;
     border: none;
     padding: 15px;
-    border-radius: 10px;
+    border-radius: 50px;
     font-size: 1rem;
     font-weight: bold;
     cursor: pointer;
-    transition: all 0.3s;
+    transition: all 0.4s ease;
+    box-shadow: 0 4px 20px rgba(255, 201, 227, 0.4);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
 }
 
 .btn-add-cart:hover {
-    background: #7b1fa2;
-    transform: scale(1.02);
+    background: linear-gradient(135deg, #ffb3d9, #c79ef3, #a0d7ff);
+    transform: scale(1.05) translateY(-2px);
+    box-shadow: 0 8px 30px rgba(255, 179, 217, 0.5);
 }
 
 /* Adoption Section */
 .adoption-section {
-    background: white;
+    background: linear-gradient(135deg, #ffeef8, #f3e5f5);
     padding: 60px 20px;
+    border-radius: 30px;
+    margin: 20px;
 }
 
 .section-subtitle {
     text-align: center;
     font-size: 1.2rem;
-    color: #666;
+    color: #ab47bc;
     margin-bottom: 40px;
 }
 
@@ -284,25 +345,26 @@ body {
 .adoption-card {
     border-radius: 20px;
     overflow: hidden;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 10px 30px rgba(206, 147, 216, 0.3);
     transition: all 0.3s;
+    border: 3px solid white;
 }
 
 .adoption-card:hover {
     transform: translateY(-10px);
-    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+    box-shadow: 0 15px 40px rgba(206, 147, 216, 0.4);
 }
 
 .purple-bg {
-    background: linear-gradient(135deg, #e1bee7, #ce93d8);
+    background: linear-gradient(135deg, #f3e5f5, #e1bee7);
 }
 
 .blue-bg {
-    background: linear-gradient(135deg, #bbdefb, #90caf9);
+    background: linear-gradient(135deg, #e1f5fe, #b3e5fc);
 }
 
 .pink-bg {
-    background: linear-gradient(135deg, #f8bbd0, #f48fb1);
+    background: linear-gradient(135deg, #fce4ec, #f8bbd0);
 }
 
 .pet-image {
@@ -311,91 +373,175 @@ body {
     align-items: center;
     justify-content: center;
     font-size: 10rem;
-    background: rgba(255, 255, 255, 0.5);
+    background: rgba(255, 255, 255, 0.6);
 }
 
 .pet-info {
     padding: 30px;
+    background: rgba(255, 255, 255, 0.8);
 }
 
 .pet-info h3 {
     font-size: 2rem;
-    color: #333;
+    background: linear-gradient(135deg, #ba68c8, #f48fb1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
     margin-bottom: 10px;
 }
 
 .pet-type {
     font-size: 1.2rem;
-    color: #555;
+    color: #ab47bc;
     margin-bottom: 5px;
 }
 
 .pet-age {
     font-size: 1rem;
-    color: #666;
+    color: #ce93d8;
     margin-bottom: 20px;
 }
 
+/* Botón Adoptar - TONOS PASTELES */
 .btn-adopt {
     width: 100%;
-    background: linear-gradient(135deg, #9c27b0, #e91e63);
+    background: linear-gradient(135deg, #ffc9e3, #d4b5f7, #b8e3ff);
     color: white;
     border: none;
     padding: 15px;
-    border-radius: 10px;
+    border-radius: 50px;
     font-size: 1.1rem;
     font-weight: bold;
     cursor: pointer;
-    transition: all 0.3s;
+    transition: all 0.4s ease;
+    box-shadow: 0 4px 20px rgba(255, 201, 227, 0.4);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
 }
 
 .btn-adopt:hover {
-    box-shadow: 0 5px 20px rgba(156, 39, 176, 0.4);
-    transform: scale(1.02);
+    background: linear-gradient(135deg, #ffb3d9, #c79ef3, #a0d7ff);
+    transform: scale(1.05) translateY(-2px);
+    box-shadow: 0 8px 30px rgba(255, 179, 217, 0.5);
 }
 
 /* Footer */
 .footer {
-    background: #2c2c2c;
-    color: white;
+    background: linear-gradient(135deg, #f3e5f5, #e1f5fe, #fce4ec);
+    color: #7b1fa2;
     padding: 50px 20px;
     text-align: center;
+    border-radius: 30px 30px 0 0;
+    margin-top: 40px;
+    box-shadow: 0 -5px 30px rgba(206, 147, 216, 0.2);
 }
 
 .footer-icon {
     font-size: 4rem;
     margin-bottom: 15px;
+    filter: drop-shadow(0 4px 8px rgba(186, 104, 200, 0.3));
+    animation: pawMove 3s ease-in-out infinite;
+    display: inline-block;
+}
+
+@keyframes pawMove {
+    0%, 100% {
+        transform: translateX(0) rotate(0deg);
+    }
+    25% {
+        transform: translateX(-15px) rotate(-5deg);
+    }
+    50% {
+        transform: translateX(0) rotate(0deg);
+    }
+    75% {
+        transform: translateX(15px) rotate(5deg);
+    }
 }
 
 .footer h3 {
     font-size: 2rem;
     margin-bottom: 10px;
+    background: linear-gradient(135deg, #ba68c8, #f48fb1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
 }
 
 .footer > p {
-    color: #aaa;
+    color: #ab47bc;
     margin-bottom: 30px;
+    font-size: 1.1rem;
 }
 
+/* Redes Sociales */
 .social-links {
     display: flex;
     justify-content: center;
-    gap: 30px;
+    gap: 25px;
     margin-bottom: 30px;
+    flex-wrap: wrap;
 }
 
-.social-links a {
-    color: #aaa;
+.social-icon {
+    display: flex;
+    align-items: center;
+    gap: 12px;
     text-decoration: none;
-    transition: color 0.3s;
+    transition: all 0.4s ease;
+    padding: 15px 30px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 15px rgba(206, 147, 216, 0.3);
 }
 
-.social-links a:hover {
-    color: white;
+.social-icon svg {
+    transition: transform 0.4s ease;
+}
+
+/* Facebook - Azul pastel */
+.facebook {
+    background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+    color: #1976d2;
+}
+
+.facebook:hover {
+    background: linear-gradient(135deg, #bbdefb, #90caf9);
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(25, 118, 210, 0.4);
+}
+
+/* Instagram - Gradiente rosa/morado pastel */
+.instagram {
+    background: linear-gradient(135deg, #fce4ec, #f3e5f5);
+    color: #c2185b;
+}
+
+.instagram:hover {
+    background: linear-gradient(135deg, #f8bbd0, #e1bee7);
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(194, 24, 91, 0.4);
+}
+
+/* WhatsApp - Verde pastel */
+.whatsapp {
+    background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+    color: #388e3c;
+}
+
+.whatsapp:hover {
+    background: linear-gradient(135deg, #c8e6c9, #a5d6a7);
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(56, 142, 60, 0.4);
+}
+
+/* Animación de iconos */
+.social-icon:hover svg {
+    transform: scale(1.3) rotate(10deg);
 }
 
 .copyright {
-    color: #666;
+    color: #ce93d8;
     font-size: 0.9rem;
 }
 
@@ -414,11 +560,16 @@ body {
         background: white;
         flex-direction: column;
         padding: 20px;
-        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        box-shadow: 0 4px 20px rgba(233, 30, 99, 0.1);
     }
 
     .nav.active {
         display: flex;
+    }
+
+    .hero {
+        margin: 10px;
+        border-radius: 20px;
     }
 
     .hero h2 {
@@ -441,6 +592,26 @@ body {
     .adoption-grid {
         grid-template-columns: 1fr;
     }
+
+    .adoption-section {
+        margin: 10px;
+        border-radius: 20px;
+    }
+    
+    .social-icon {
+        padding: 12px 20px;
+        font-size: 1rem;
+    }
+    
+    .social-icon svg {
+        width: 28px;
+        height: 28px;
+    }
+
+    /* NUEVO: Ajuste de imágenes en móvil */
+    .product-image-container {
+        height: 200px;
+    }
 }
 
 @media (max-width: 480px) {
@@ -456,8 +627,65 @@ body {
         font-size: 1.5rem;
     }
 
-    .product-image,
-    .pet-image {
+    .emoji-icon {
         font-size: 4rem;
     }
+    
+    .pet-image {
+        font-size: 6rem;
+    }
+
+    /* NUEVO: Ajuste de imágenes en móviles pequeños */
+    .product-image-container {
+        height: 180px;
+        padding: 15px;
+    }
 }
+
+/* ==== Estilo para las imágenes de Adopción ==== */
+.pet-image {
+  height: 250px;                /* Tamaño del cuadro donde va la imagen */
+  display: flex;
+  align-items: center;          /* Centra verticalmente */
+  justify-content: center;      /* Centra horizontalmente */
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 20px 20px 0 0; /* Bordes redondeados arriba */
+  overflow: hidden;             /* Para que la imagen no se salga del cuadro */
+}
+
+.pet-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;          /* Ajusta al cuadro sin deformar */
+  max-width: 180px;             /* Tamaño máximo de la imagen */
+  max-height: 180px;
+  transition: transform 0.3s ease;
+}
+
+/* Animación suave al pasar el mouse */
+.pet-img:hover {
+  transform: scale(1.05);
+}
+
+/* Contenedor de la imagen en Adopción */
+.pet-image-container {
+    width: 100%;
+    height: 200px; /* MÁS PEQUEÑO para que no se estire */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; /* recorta lo que sobra */
+    border-radius: 20px; 
+    background: rgba(255, 255, 255, 0.7);
+}
+
+/* Imagen dentro del cuadro */
+.pet-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* evita la deformación */
+    border-radius: 20px;
+}
+
+
+
